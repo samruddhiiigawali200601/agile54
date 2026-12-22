@@ -1,1 +1,10 @@
-*
+node_modules/
+dist/
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+.env
+appsettings.Development.json
